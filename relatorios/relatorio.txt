@@ -1,0 +1,32 @@
+============================================================
+📊 RELATÓRIO DO DETETIVE DE LOGS
+============================================================
+
+📌 Total de linhas analisadas: 10
+
+🔍 TOP 5 IPs MAIS FREQUENTES
+----------------------------------------
+   192.168.1.10: 5 requisições
+   192.168.1.11: 1 requisições
+   192.168.1.12: 1 requisições
+   192.168.1.13: 1 requisições
+   192.168.1.14: 1 requisições
+
+📌 STATUS HTTP
+----------------------------------------
+   ✅ OK: 5 ocorrências
+   🔐 Não autorizado: 3 ocorrências
+   🚫 Proibido: 1 ocorrências
+   ❌ Não encontrado: 1 ocorrências
+
+🚨 ALERTAS DE SEGURANÇA
+----------------------------------------
+   🔴 IP 192.168.1.10 fez 3 tentativas de login falhas! (possível ataque)
+
+📌 MÉTODOS HTTP UTILIZADOS
+----------------------------------------
+   GET: 6 vezes
+   POST: 4 vezes
+
+============================================================
+📅 Relatório gerado em: 26/06/2026 13:13
